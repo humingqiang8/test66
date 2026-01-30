@@ -1,0 +1,66 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 底面渐变 -->
+    <linearGradient id="baseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0522D;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 左侧面渐变 -->
+    <linearGradient id="leftFaceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B4533;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B6545;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 右侧面渐变 -->
+    <linearGradient id="rightFaceGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#754E3A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#956A56;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 前侧面渐变 -->
+    <linearGradient id="frontFaceGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#855842;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A57862;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 高光 -->
+    <radialGradient id="highlight" cx="30%" cy="30%" r="20%">
+      <stop offset="0%" style="stop-color:white;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:white;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 阴影 -->
+  <ellipse cx="150" cy="230" rx="80" ry="25" fill="black" opacity="0.3"/>
+  
+  <!-- 底面（三角形） -->
+  <polygon points="60,220 240,220 150,50" 
+           fill="url(#baseGradient)" 
+           stroke="#5D4037" 
+           stroke-width="2"/>
+  
+  <!-- 左侧面 -->
+  <polygon points="60,220 150,50 150,220" 
+           fill="url(#leftFaceGradient)" 
+           stroke="#5D4037" 
+           stroke-width="1.5"/>
+  
+  <!-- 右侧面 -->
+  <polygon points="240,220 150,50 150,220" 
+           fill="url(#rightFaceGradient)" 
+           stroke="#5D4037" 
+           stroke-width="1.5"/>
+  
+  <!-- 前侧面（透明度调整） -->
+  <polygon points="60,220 240,220 150,50" 
+           fill="url(#frontFaceGradient)" 
+           fill-opacity="0.9"
+           stroke="#5D4037" 
+           stroke-width="1.5"/>
+  
+  <!-- 高光效果 -->
+  <polygon points="90,180 150,50 150,180" 
+           fill="url(#highlight)" 
+           stroke="none"/>
+</svg>
